@@ -1,0 +1,82 @@
+Goal:
+Build a responsive, animated marketing website for ASEAN Student Forum 2026 (ASF 26) using pure HTML, CSS, and vanilla JavaScript — no React, frameworks, or imports.
+Each main page = its own .html file linked by a nav bar.
+All interactivity (animations, counters, countdowns, filters) = JavaScript only.
+
+🎨 Theme
+
+Gradient: deep blue → indigo → purple.
+
+--blue:#1E3A8A;--indigo:#4F46E5;--purple:#7C3AED;--ink:#0F172A;
+--slate:#64748B;--sky:#E0F2FE;--white:#FFF;
+
+
+Font = Inter (700–800 headings, 400–500 body).
+Buttons: rounded-xl, shadow, hover lift.
+Soft glow backgrounds + ASEAN map watermark.
+
+📅 Event Basics
+
+ASEAN Student Forum 2026
+30 June – 6 July 2026 · Universiti Teknologi PETRONAS (UTP), Malaysia
+Theme “Together Building an Inclusive and Sustainable Future.”
+Slogan “Dream for ASEAN, Soar as One.”
+Pillars: Digital Economy, Circular Economy, Climate Change, Democracy, Mental Health, Women’s Empowerment.
+
+🗂 Pages / Sections
+
+Home: hero (title, dates, venue); CTAs (“Register Now” → {{registration_url}}, “Download Proposal” → {{proposal_download_url}}); live Participant Counter (click → register); Countdown Timer (to 2026-06-30 09:00 MYT); Topic cards (6); “What’s New” ( CSR · Global Village · 6-Month Funding ); Partner logos scroll.
+About: ASF purpose + ASEAN Vision 2026–2045 + UTP / UTP-ASA blurbs.
+Topics: six sections (Objectives + Points) with filter buttons.
+Programme: 7-day agenda (Opening, Workshops, Townhall, CSR, Tour, Gala).
+Speakers/VVIPs: cards with “TBA” allowed.
+CSR & Cultural: table of 10 programmes + Join Now link + Global Village & Gala Night intro.
+Register: eligibility (15–35 years, students) + Register button.
+FAQ: include fees, awards, mentorship, topics, CSR, attire, etc.
+Contact: form (Name, Email, University, Country, Message) + footer email & socials.
+
+⚙ JavaScript Features
+
+Live Participant Counter (auto hourly update + click redirect).
+
+Countdown Timer to event.
+
+Filter system (Topics / CSR).
+
+Scroll animations (fade, slide).
+
+Lazy-load images + responsive design.
+
+Accessibility AA contrast & focus states.
+
+🧩 Variables
+{{registration_url}}
+{{live_participant_count}}
+{{manual_participant_count}}
+{{proposal_download_url}}
+{{contact_email}}
+{{social_links}}
+
+🔍 SEO & Metadata
+
+Title: ASEAN Student Forum 2026 — UTP, Malaysia
+Meta: ASF 26 gathers ASEAN + Plus Six youth leaders, 30 June – 6 July 2026 at UTP.
+OpenGraph: ASF26 wordmark + gradient background.
+Add simple Event JSON-LD schema.
+
+🎨 Style & Animation
+
+Hero gradient 140° blue→purple with soft glow.
+Cards radius 16px + hover lift.
+Outline icons, consistent stroke.
+Smooth scroll fade/slide in on view + hover transition lift.
+
+🧾 Deliverables
+
+Multi-page HTML + CSS + JS site.
+
+Shared header/footer + CSS variables.
+
+JS modules: Counter, Countdown, Filter.
+
+Clean commented code ready for Vercel / GitHub Pages (no build step).

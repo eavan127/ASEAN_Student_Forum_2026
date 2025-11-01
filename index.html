@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ASEAN Student Forum 2026 — UTP, Malaysia</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="ASF 26 gathers ASEAN + Plus Six youth leaders, 30 June – 6 July 2026 at Universiti Teknologi PETRONAS (UTP), Malaysia. Theme: Together Building an Inclusive and Sustainable Future.">
+  <meta name="keywords" content="ASEAN, Student Forum, ASF 2026, UTP Malaysia, Youth Leadership, ASEAN Vision 2045">
+  <meta name="author" content="ASEAN Student Forum 2026">
+  
+  <!-- Open Graph Meta Tags -->
+  <meta property="og:title" content="ASEAN Student Forum 2026 — UTP, Malaysia">
+  <meta property="og:description" content="ASF 26 gathers ASEAN + Plus Six youth leaders, 30 June – 6 July 2026 at UTP.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://asf2026.org">
+  <meta property="og:image" content="https://asf2026.org/images/og-image.jpg">
+  
+  <!-- Twitter Card Meta Tags -->
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="ASEAN Student Forum 2026">
+  <meta name="twitter:description" content="Join ASEAN + Plus Six youth leaders at UTP Malaysia, 30 June – 6 July 2026">
+  <meta name="twitter:image" content="https://asf2026.org/images/og-image.jpg">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Stylesheet -->
+  <link rel="stylesheet" href="css/styles.css">
+  
+  <!-- Event JSON-LD Schema -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Event",
+    "name": "ASEAN Student Forum 2026",
+    "description": "Together Building an Inclusive and Sustainable Future",
+    "startDate": "2026-06-30T09:00:00+08:00",
+    "endDate": "2026-07-06T18:00:00+08:00",
+    "eventStatus": "https://schema.org/EventScheduled",
+    "eventAttendanceMode": "https://schema.org/OfflineEventAttendanceMode",
+    "location": {
+      "@type": "Place",
+      "name": "Universiti Teknologi PETRONAS",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Seri Iskandar",
+        "addressRegion": "Perak",
+        "addressCountry": "MY"
+      }
+    },
+    "organizer": {
+      "@type": "Organization",
+      "name": "UTP ASEAN Student Association",
+      "url": "https://asf2026.org"
+    }
+  }
+  </script>
+</head>
+<body>
+  <!-- Header & Navigation -->
+  <header class="header">
+    <nav class="nav-container">
+      <div class="logo">ASF 2026</div>
+      
+      <ul class="nav-menu">
+        <li><a href="index.html" class="nav-link active">Home</a></li>
+        <li><a href="about.html" class="nav-link">About</a></li>
+        <li><a href="topics.html" class="nav-link">Topics</a></li>
+        <li><a href="programme.html" class="nav-link">Programme</a></li>
+        <li><a href="speakers.html" class="nav-link">Speakers</a></li>
+        <li><a href="csr.html" class="nav-link">CSR & Cultural</a></li>
+        <li><a href="register.html" class="nav-link">Register</a></li>
+        <li><a href="faq.html" class="nav-link">FAQ</a></li>
+        <li><a href="contact.html" class="nav-link">Contact</a></li>
+      </ul>
+      
+      <div class="mobile-toggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>ASEAN Student Forum 2026</h1>
+      <p class="hero-subtitle">Together Building an Inclusive and Sustainable Future</p>
+      <p class="hero-details">30 June – 6 July 2026 · Universiti Teknologi PETRONAS (UTP), Malaysia</p>
+      <p class="hero-details" style="font-style: italic; font-size: 1.1rem;">Dream for ASEAN, Soar as One</p>
+      
+      <div class="cta-buttons">
+        <a href="register.html" class="btn btn-primary">Register Now</a>
+        <a href="assets/asf2026-proposal.pdf" class="btn btn-secondary" download>Download Proposal</a>
+      </div>
+      
+      <!-- Participant Counter -->
+      <div class="counter-container">
+        <h3 style="color: var(--white); margin-bottom: 0.5rem;">Registered Participants</h3>
+        <div class="counter-display" id="participant-counter" title="Click to register">1,250</div>
+        <p style="color: var(--white); opacity: 0.9; font-size: 0.9rem;">Click the number to join us!</p>
+      </div>
+      
+      <!-- Countdown Timer -->
+      <div class="countdown-container">
+        <h3 style="color: var(--white); margin-bottom: 1rem;">Event Starts In</h3>
+        <div id="countdown"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Six Pillars Section -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title text-gradient">Six Pillars of ASF 2026</h2>
+      
+      <div class="grid grid-3">
+        <div class="topic-card slide-up">
+          <div class="topic-icon">💻</div>
+          <h3 class="card-title">Digital Economy</h3>
+          <p class="card-text">Exploring digital transformation, innovation, and technology-driven solutions for ASEAN's economic growth and prosperity.</p>
+        </div>
+        
+        <div class="topic-card slide-up">
+          <div class="topic-icon">♻️</div>
+          <h3 class="card-title">Circular Economy</h3>
+          <p class="card-text">Promoting sustainable practices, waste reduction, and resource efficiency to build a resilient circular economy.</p>
+        </div>
+        
+        <div class="topic-card slide-up">
+          <div class="topic-icon">🌍</div>
+          <h3 class="card-title">Climate Change</h3>
+          <p class="card-text">Addressing environmental challenges through collaborative action, green initiatives, and climate resilience strategies.</p>
+        </div>
+        
+        <div class="topic-card slide-up">
+          <div class="topic-icon">🗳️</div>
+          <h3 class="card-title">Democracy</h3>
+          <p class="card-text">Strengthening democratic values, civic engagement, and participatory governance across ASEAN nations.</p>
+        </div>
+        
+        <div class="topic-card slide-up">
+          <div class="topic-icon">🧠</div>
+          <h3 class="card-title">Mental Health</h3>
+          <p class="card-text">Raising awareness about mental well-being, breaking stigmas, and promoting holistic health support systems.</p>
+        </div>
+        
+        <div class="topic-card slide-up">
+          <div class="topic-icon">👩</div>
+          <h3 class="card-title">Women's Empowerment</h3>
+          <p class="card-text">Advancing gender equality, women's rights, and creating inclusive opportunities for women in leadership.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What's New Section -->
+  <section class="section section-bg-gradient">
+    <div class="container">
+      <h2 class="section-title text-gradient">What's New in ASF 2026</h2>
+      
+      <div class="grid grid-3">
+        <div class="card fade-in">
+          <h3 class="card-title">🤝 CSR Programmes</h3>
+          <p class="card-text">Engage in 10 impactful Corporate Social Responsibility initiatives that make a real difference in local communities across Malaysia.</p>
+          <a href="csr.html" class="btn btn-gradient" style="margin-top: 1rem; display: inline-block; padding: 0.75rem 1.5rem;">Learn More</a>
+        </div>
+        
+        <div class="card fade-in">
+          <h3 class="card-title">🌏 Global Village</h3>
+          <p class="card-text">Experience diverse ASEAN cultures through interactive exhibitions, traditional performances, and authentic cultural exchanges.</p>
+          <a href="csr.html#global-village" class="btn btn-gradient" style="margin-top: 1rem; display: inline-block; padding: 0.75rem 1.5rem;">Explore</a>
+        </div>
+        
+        <div class="card fade-in">
+          <h3 class="card-title">💰 6-Month Funding</h3>
+          <p class="card-text">Winners receive 6 months of project funding to implement their solutions and create lasting impact in their communities.</p>
+          <a href="faq.html#funding" class="btn btn-gradient" style="margin-top: 1rem; display: inline-block; padding: 0.75rem 1.5rem;">Details</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Partner Logos Section -->
+  <section class="section">
+    <div class="container">
+      <h2 class="section-title">Our Partners</h2>
+      
+      <div class="partners-scroll">
+        <div class="partners-track">
+          <!-- Duplicate logos for seamless scroll effect -->
+          <div class="partner-logo" style="width: 150px; height: 80px; background: var(--gray-200); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--slate); font-weight: bold;">Partner 1</div>
+          <div class="partner-logo" style="width: 150px; height: 80px; background: var(--gray-200); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--slate); font-weight: bold;">Partner 2</div>
+          <div class="partner-logo" style="width: 150px; height: 80px; background: var(--gray-200); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--slate); font-weight: bold;">Partner 3</div>
+          <div class="partner-logo" style="width: 150px; height: 80px; background: var(--gray-200); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--slate); font-weight: bold;">Partner 4</div>
+          <div class="partner-logo" style="width: 150px; height: 80px; background: var(--gray-200); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--slate); font-weight: bold;">Partner 5</div>
+          <div class="partner-logo" style="width: 150px; height: 80px; background: var(--gray-200); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--slate); font-weight: bold;">Partner 6</div>
+          <!-- Duplicates for seamless loop -->
+          <div class="partner-logo" style="width: 150px; height: 80px; background: var(--gray-200); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--slate); font-weight: bold;">Partner 1</div>
+          <div class="partner-logo" style="width: 150px; height: 80px; background: var(--gray-200); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--slate); font-weight: bold;">Partner 2</div>
+          <div class="partner-logo" style="width: 150px; height: 80px; background: var(--gray-200); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--slate); font-weight: bold;">Partner 3</div>
+          <div class="partner-logo" style="width: 150px; height: 80px; background: var(--gray-200); border-radius: 8px; display: flex; align-items: center; justify-content: center; color: var(--slate); font-weight: bold;">Partner 4</div>
+        </div>
+      </div>
+      
+      <div style="text-align: center; margin-top: 2rem;">
+        <p class="card-text">Interested in becoming a partner? <a href="contact.html" style="color: var(--indigo); font-weight: bold;">Contact us</a></p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-content">
+      <div class="footer-section">
+        <h3>ASEAN Student Forum 2026</h3>
+        <p style="color: var(--slate); line-height: 1.7;">Together Building an Inclusive and Sustainable Future. Join ASEAN and Plus Six youth leaders for a transformative experience.</p>
+        <div class="social-links">
+          <a href="https://facebook.com/asf2026" class="social-link" aria-label="Facebook" target="_blank" rel="noopener">
+            <span style="font-size: 1.5rem;">📘</span>
+          </a>
+          <a href="https://instagram.com/asf2026" class="social-link" aria-label="Instagram" target="_blank" rel="noopener">
+            <span style="font-size: 1.5rem;">📷</span>
+          </a>
+          <a href="https://twitter.com/asf2026" class="social-link" aria-label="Twitter" target="_blank" rel="noopener">
+            <span style="font-size: 1.5rem;">🐦</span>
+          </a>
+          <a href="https://linkedin.com/company/asf2026" class="social-link" aria-label="LinkedIn" target="_blank" rel="noopener">
+            <span style="font-size: 1.5rem;">💼</span>
+          </a>
+        </div>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Quick Links</h3>
+        <ul class="footer-links">
+          <li><a href="about.html">About ASF</a></li>
+          <li><a href="topics.html">Six Pillars</a></li>
+          <li><a href="programme.html">Programme</a></li>
+          <li><a href="speakers.html">Speakers</a></li>
+          <li><a href="register.html">Register Now</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Information</h3>
+        <ul class="footer-links">
+          <li><a href="faq.html">FAQ</a></li>
+          <li><a href="csr.html">CSR & Cultural</a></li>
+          <li><a href="contact.html">Contact Us</a></li>
+          <li><a href="assets/asf2026-proposal.pdf" download>Download Proposal</a></li>
+        </ul>
+      </div>
+      
+      <div class="footer-section">
+        <h3>Contact</h3>
+        <p style="color: var(--slate);">
+          <strong>Email:</strong><br>
+          info@asf2026.org<br><br>
+          <strong>Location:</strong><br>
+          Universiti Teknologi PETRONAS<br>
+          Seri Iskandar, Perak, Malaysia
+        </p>
+      </div>
+    </div>
+    
+    <div class="footer-bottom">
+      <p>&copy; 2025 ASEAN Student Forum 2026. All rights reserved. Organized by UTP ASEAN Student Association.</p>
+    </div>
+  </footer>
+
+  <!-- JavaScript Files -->
+  <script src="js/counter.js"></script>
+  <script src="js/countdown.js"></script>
+  <script src="js/animations.js"></script>
+  <script src="js/lazy-load.js"></script>
+</body>
+</html>
